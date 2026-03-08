@@ -6,4 +6,4 @@ Following approches are under consideration by the great developers to enhance t
 - Add a GUI for mediocre users which will be user-friendly approach so that even infant 👶 could also use it easily to explore the universe
 - Adding more advanced functionalities for the ease of users
 So dear userS get yourself ready to explore our new version of NASA MANAGEMENT STREAMLINES present by Group of COMBO'S-HZZ which is going to be launched soon
-I know the excitation is palpable but would have to wait for it and I promise it would release before GTA VI
+I know the excitation is palpable but would have to wait for it and I promise it would be released before GTA VI
